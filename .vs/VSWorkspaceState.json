@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\app",
+    "\\app\\Http",
+    "\\resources",
+    "\\resources\\views",
+    "\\resources\\views\\manager",
+    "\\resources\\views\\worker",
+    "\\routes"
+  ],
+  "SelectedNode": "\\resources\\views\\footer.blade.php",
+  "PreviewInSolutionExplorer": false
+}
